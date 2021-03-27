@@ -1,3 +1,10 @@
 Welcome to the VTT-Foundry-Eclipse-Phase-Ed-2 wiki!
 
 You can find and buy the Eclipse Phase Rule book at -> https://posthuman.shop
+
+
+Project Approach
+1. Create manual Character Sheet
+2. Add Compendium Equipment Items - Guns, Equipments, Morphs - Create compendiums as Modules -> https://pumbers.github.io/game-manglement/articles/vtt_compendia_building/
+
+3. Automate Character sheet - Calculated traits, skills based on Attributes
