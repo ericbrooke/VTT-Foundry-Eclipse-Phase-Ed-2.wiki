@@ -8,6 +8,7 @@ You can find and buy the Eclipse Phase Rule book at -> https://posthuman.shop
 * [Handlebars](https://handlebarsjs.com/guide/#what-is-handlebars)
 * Less
 * Gulp
+* JSON
 
 ## Project Approach
 
