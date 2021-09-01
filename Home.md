@@ -1,5 +1,8 @@
 Welcome to the VTT-Foundry-Eclipse-Phase-Ed-2 wiki!
 
+##Manual Down of Github Repo
+Rename the folder 'ep2' and then put into your systems folder
+
 You can find and buy the Eclipse Phase Rule book at -> https://posthuman.shop
 
 ## Technologies 
